@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #071b2d, #123e55);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.welcome {
+  padding: 50px 15px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+img {
+  width: 90%;
+  max-width: 450px;
+  margin: 25px auto;
+}
+
+p {
+  font-size: 22px;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  background: white;
+  color: #071b2d;
+}
